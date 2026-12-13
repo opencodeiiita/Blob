@@ -84,5 +84,6 @@ export const quotes: string[] = [
   "Loading with care.",
   "Almost aligned.",
   "Settling in.",
+  "Great things are built one patient moment at a time.",
   
 ];
