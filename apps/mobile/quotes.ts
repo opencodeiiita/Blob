@@ -85,4 +85,9 @@ export const quotes: string[] = [
   "Almost aligned.",
   "Settling in.",
   
+  "Stay curious — the good stuff is still loading.",
+  "Behind every spinner is something worth waiting for.",
+  "Good code, like good coffee, takes a moment to brew.",
+  "Loading is just the app warming up for you.",
+  "Almost ready — the last mile is the sweetest.",
 ];
