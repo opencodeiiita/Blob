@@ -177,4 +177,5 @@ export const CONTRIBUTORS: Contributor[] = [
     name:"Eshaan Agrawal",
     github:"eshaanag",
   },
+  { name: "Sumit Patil", github: "sumitjp07" },
 ];
